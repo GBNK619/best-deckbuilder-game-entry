@@ -59,4 +59,12 @@ descriptions (Blazing Arc, Pyre Nova).
 
 ## Validation
 
-Validation pending director screenshot pass.
+Validated by director 2026-12-12: dossier builds locally
+(`MAKEFUN_OUTPUT_DIR=<tmp> node main.ts` writes dossier.json, 768,008
+bytes); 4 screenshots rendered headlessly at 1280x800, each under
+256 KiB (133,022 / 130,513 / 106,959 / 132,395 bytes), poses
+start/play/return/end at seed 7, all visually inspected. One cover
+defect found and fixed (combat log clipped in the cover's right panel;
+the log now shows only in combat). JS syntax checked with
+`node --check` on all three modules. Balance beyond the screenshot
+poses is untested by full playthrough.
